@@ -9,7 +9,7 @@
 | [DrvMOXANportJP](Drivers/MOXANportJP/README.ru.md) | Контролирует и администрирует сетевые преобразователи последовательных интерфейсов MOXA NPort. |
 | [DrvParserTextJP](Drivers/ParserTextJP/README.ru.md) | Разбирает текстовые файлы и передаёт их содержимое в теги Rapid SCADA. |
 | [DrvParserTextInDatabaseJP](Drivers/ParserTextInDatabaseJP/README.ru.md) | Разбирает текстовые файлы и записывает извлечённые значения в базу данных. |
-| [ExtScriptCompilerJP](ScadaAdmin/ScriptCompilerJP/README.ru.md) | Предоставляет средства редактирования и компиляции скриптов в Администраторе Rapid SCADA. |
+| [ExtScriptCompilerJP](ScadaAdmin/ScriptCompilerJP/README.ru.md) | Позволяет редактировать скрипты C# и проверять методы с данными каналов в Администраторе Rapid SCADA. |
 | [ExtSnmpJP](ScadaAdmin/SnmpJP/README.ru.md) | Предоставляет расширение SNMP для Администратора Rapid SCADA. |
 | [ExtTrendJP](ScadaAdmin/TrendJP/README.ru.md) | Предоставляет расширение трендов для Администратора Rapid SCADA. |
 | [PlgMimControlsJP](ScadaWeb/PlgMimControlsJP/README.ru.md) | Добавляет операторские элементы управления с подтверждённой обратной связью на мнемосхемы Rapid SCADA. |

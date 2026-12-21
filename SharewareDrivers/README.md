@@ -9,7 +9,7 @@ Drivers, Administrator extensions and Webstation plugins.
 | [DrvMOXANportJP](Drivers/MOXANportJP/README.md) | Monitors and administers MOXA NPort serial device servers. |
 | [DrvParserTextJP](Drivers/ParserTextJP/README.md) | Parses text files and maps their contents to Rapid SCADA tags. |
 | [DrvParserTextInDatabaseJP](Drivers/ParserTextInDatabaseJP/README.md) | Parses text files and writes extracted values to a database. |
-| [ExtScriptCompilerJP](ScadaAdmin/ScriptCompilerJP/README.md) | Provides script editing and compilation tools for Rapid SCADA Administrator. |
+| [ExtScriptCompilerJP](ScadaAdmin/ScriptCompilerJP/README.md) | Lets you edit C# scripts and test methods with channel data in Rapid SCADA Administrator. |
 | [ExtSnmpJP](ScadaAdmin/SnmpJP/README.md) | Provides the SNMP extension distributed for Rapid SCADA Administrator. |
 | [ExtTrendJP](ScadaAdmin/TrendJP/README.md) | Provides the trend extension distributed for Rapid SCADA Administrator. |
 | [PlgMimControlsJP](ScadaWeb/PlgMimControlsJP/README.md) | Adds operator controls with confirmed feedback to Rapid SCADA mimic diagrams. |

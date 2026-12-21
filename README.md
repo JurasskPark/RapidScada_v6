@@ -48,7 +48,7 @@ Drivers, Server modules, Administrator extensions and Webstation plugins for Rap
 | [DrvMOXANportJP](SharewareDrivers/Drivers/MOXANportJP/README.md) | Polls MOXA NPort device diagnostics through SNMP. |
 | [DrvParserTextJP](SharewareDrivers/Drivers/ParserTextJP/README.md) | Parses text files and maps their contents to Rapid SCADA tags. |
 | [DrvParserTextInDatabaseJP](SharewareDrivers/Drivers/ParserTextInDatabaseJP/README.md) | Parses text files and writes extracted values to a database. |
-| [ExtScriptCompilerJP](SharewareDrivers/ScadaAdmin/ScriptCompilerJP/README.md) | Provides script editing and compilation tools for Rapid SCADA Administrator. |
+| [ExtScriptCompilerJP](SharewareDrivers/ScadaAdmin/ScriptCompilerJP/README.md) | Lets you edit C# scripts and test methods with channel data in Rapid SCADA Administrator. |
 | [ExtSnmpJP](SharewareDrivers/ScadaAdmin/SnmpJP/README.md) | Provides the SNMP extension distributed for Rapid SCADA Administrator. |
 | [ExtTrendJP](SharewareDrivers/ScadaAdmin/TrendJP/README.md) | Provides the trend extension distributed for Rapid SCADA Administrator. |
 | [PlgMimControlsJP](SharewareDrivers/ScadaWeb/PlgMimControlsJP/README.md) | Adds operator controls with confirmed feedback to Rapid SCADA mimic diagrams. |
